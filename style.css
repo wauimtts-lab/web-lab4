@@ -1,0 +1,358 @@
+
+
+body {
+    background: lightpink;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    margin: 0;
+    padding: 30px;
+}
+
+.content {
+    display: flex;
+    width: 90%;
+    margin: 30px auto;
+    gap: 30px;
+}
+
+.content-left {
+    background: white;
+    margin: 10px;
+    padding: 30px;
+    width: 50%;
+    border-radius: 20px;
+}
+
+.content-right {
+    background: white;
+    margin: 10px;
+    padding: 30px;
+    width: 50%;
+    border-radius: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+    color: rebeccapurple;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 25px;
+    color: #c06c9b;
+    margin-top: 25px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+pre {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: rebeccapurple;
+    white-space: pre-wrap;
+    line-height: 1.6;
+}
+
+ul,
+ol {
+    color: rebeccapurple;
+    font-size: 15px;
+}
+
+li {
+    margin: 10px;
+}
+
+a {
+    color: rebeccapurple;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.photo-text {
+    color: rebeccapurple;
+    font-size: 40px;
+    text-align: center;
+}
+
+/* ===== Дополнения к лабораторной по JavaScript ===== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Кнопки */
+.btn {
+    background: rebeccapurple;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 22px;
+    font-size: 16px;
+    font-family: inherit;
+    cursor: pointer;
+    margin: 10px 0;
+}
+
+.btn:hover {
+    background: #c06c9b;
+}
+
+/* Шапка и меню (задание 2) */
+.site-header {
+    background: white;
+    width: 90%;
+    margin: 0 auto;
+    padding: 15px 30px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px 30px;
+}
+
+.site-title {
+    color: rebeccapurple;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 25px;
+}
+
+.menu-toggle {
+    display: none;
+    margin-left: auto;
+    background: rebeccapurple;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* Задание 1: скрытый блок */
+.hidden-block {
+    display: none;
+    color: rebeccapurple;
+}
+
+.hidden-block.show {
+    display: block;
+}
+
+/* Задание 7: аккордеон */
+.faq-item {
+    border-bottom: 1px solid #e6d3e0;
+}
+
+.faq-question {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: none;
+    border: none;
+    padding: 14px 0;
+    font-size: 17px;
+    font-family: inherit;
+    font-weight: bold;
+    color: rebeccapurple;
+    cursor: pointer;
+}
+
+.faq-question::after {
+    content: "+";
+    float: right;
+}
+
+.faq-item.open .faq-question::after {
+    content: "\2212";
+}
+
+.faq-answer {
+    display: none;
+}
+
+.faq-item.open .faq-answer {
+    display: block;
+}
+
+.faq-answer p {
+    margin: 0 0 14px;
+    font-size: 16px;
+    color: #444;
+}
+
+/* Форма (задания 3-6, 10) */
+.extra .content-right {
+    text-align: left;
+}
+
+.field {
+    margin-bottom: 16px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 16px;
+    color: rebeccapurple;
+}
+
+.field input[type="text"],
+.field input[type="email"],
+.field input[type="tel"],
+.field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    font-size: 16px;
+    font-family: inherit;
+    border: 1px solid #c9b3d9;
+    border-radius: 10px;
+}
+
+.field textarea {
+    resize: vertical;
+}
+
+.field-checkbox label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.counter {
+    margin: 4px 0 0;
+    font-size: 14px;
+    color: #888;
+    text-align: right;
+}
+
+.error {
+    margin: 4px 0 0;
+    min-height: 1.2em;
+    font-size: 14px;
+    color: #d32f2f;
+}
+
+
+.invalid {
+    border-color: #d32f2f !important;
+    outline: 1px solid #d32f2f;
+}
+
+.success {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+
+.modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 100;
+}
+
+
+.modal-backdrop[hidden] {
+    display: none;
+}
+
+.modal {
+    position: relative;
+    background: white;
+    border-radius: 20px;
+    padding: 30px 40px;
+    max-width: 420px;
+    width: 100%;
+}
+
+.modal h2 {
+    margin-top: 0;
+}
+
+.modal-close {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    background: none;
+    border: none;
+    font-size: 30px;
+    line-height: 1;
+    color: rebeccapurple;
+    cursor: pointer;
+}
+
+
+.to-top {
+    display: none;
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: rebeccapurple;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 50;
+}
+
+.to-top.visible {
+    display: block;
+}
+
+
+@media (max-width: 720px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .site-nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .site-nav.open {
+        display: flex;
+    }
+
+    .content {
+        flex-direction: column;
+    }
+
+    .content-left,
+    .content-right {
+        width: auto;
+    }
+}

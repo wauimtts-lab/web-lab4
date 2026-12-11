@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа №4</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Шапка с навигацией и кнопкой-бургером (задание 2) -->
+    <header class="site-header">
+        <span class="site-title">Моя страница</span>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Меню</button>
+        <nav id="site-nav" class="site-nav">
+            <a href="#about">Обо мне</a>
+            <a href="#films">Фильмы</a>
+            <a href="#music">Музыка</a>
+            <a href="#contact">Контакты</a>
+            <a href="#faq">Вопросы</a>
+            <a href="#feedback">Написать мне</a>
+        </nav>
+    </header>
+
+    <div class="content">
+
+        <div class="content-left">
+            <h1>Это моя первая HTML страница</h1>
+
+            <h1 id="about">Обо мне</h1>
+
+            <pre><b>Меня зовут Катерина.</b> 
+Я родилась в Лос-Анджелесе. Училась в Хогвартсе. Люблю смотреть сериалы.</pre>
+
+            <!-- Задание 1: кнопка, которая показывает скрытый блок -->
+            <button type="button" class="btn" id="more-button" aria-expanded="false" aria-controls="more-info">Показать больше обо мне</button>
+            <div class="hidden-block" id="more-info">
+                <p>Люблю и ужасы, и супергероев, а музыку слушаю разную: от попа и русского рэпа до Бритни Спирс.</p>
+            </div>
+
+            <h2 id="films">Какие фильмы мне нравятся:</h2>
+            <i><ul>
+                <li>Оно</li>
+                <li>Оно 2</li>
+                <li>Человек-паук: Новый день</li>
+                <li>Мстители</li>
+            </ul></i>
+
+            <h2 id="music">Какая музыка мне нравится:</h2>
+            <i><ol>
+                <li>Поп</li>
+                <li>Ру реп</li>
+                <li>Моя волна в Яндекс Музыке</li>
+                <li>Бритни Спирс</li>
+            </ol></i>
+
+            <h2 id="contact">Как связаться со мной:</h2>
+            <p><a href="https://t.me/wauimtts">Телеграмм</a></p>
+        </div>
+
+        <div class="content-right">
+            <img src="k.jpg" alt="Моя фотография">
+
+            <img src="https://i.pinimg.com/originals/6c/b0/3a/6cb03ae1200180688c47ece4e505893e.jpg"
+                 alt="Дополнительная фотография">
+
+            <p class="photo-text"><b>Это Соня</b></p>
+        </div>
+
+    </div>
+
+    <div class="content extra">
+
+        <div class="content-left">
+            <!-- Задание 7: вопросы-аккордеон -->
+            <h2 id="faq">Частые вопросы</h2>
+            <div class="faq">
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">Как со мной связаться?</button>
+                    <div class="faq-answer"><p>Проще всего написать в Телеграм по ссылке выше или отправить сообщение через форму на этой странице.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">Что посмотреть из моих любимых фильмов?</button>
+                    <div class="faq-answer"><p>Если любите ужасы, начните с «Оно» и «Оно 2». Если ближе супергерои, смотрите «Мстителей» и «Человека-паука: Новый день».</p></div>
+                </div>
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">Что послушать из музыки?</button>
+                    <div class="faq-answer"><p>Попробуйте поп и русский рэп. А «Моя волна» в Яндекс Музыке подберёт что-нибудь под настроение.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button type="button" class="faq-question" aria-expanded="false">Кто такая Соня?</button>
+                    <div class="faq-answer"><p>Это Соня, она на фотографии справа от текста.</p></div>
+                </div>
+            </div>
+
+            <!-- Задание 8: кнопка, открывающая модальное окно -->
+            <button type="button" class="btn" id="open-modal">Открыть контакты</button>
+        </div>
+
+        <div class="content-right">
+            <!-- Задания 3-6 и 10: форма с проверкой -->
+            <h2 id="feedback">Напишите мне</h2>
+            <form id="feedback-form" novalidate>
+                <div class="field">
+                    <label for="name">Имя</label>
+                    <input type="text" id="name" name="name" autocomplete="name">
+                    <p class="error" aria-live="polite"></p>
+                </div>
+
+                <div class="field">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.ru">
+                    <p class="error" aria-live="polite"></p>
+                </div>
+
+                <div class="field">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="8 900 123-45-67">
+                    <p class="error" aria-live="polite"></p>
+                </div>
+
+                <div class="field">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" rows="5" maxlength="500"></textarea>
+                    <p class="counter" id="message-counter">0 / 500</p>
+                    <p class="error" aria-live="polite"></p>
+                </div>
+
+                <div class="field field-checkbox">
+                    <label for="consent">
+                        <input type="checkbox" id="consent" name="consent">
+                        Я даю согласие на обработку персональных данных
+                    </label>
+                    <p class="error" aria-live="polite"></p>
+                </div>
+
+                <button type="submit" class="btn">Отправить</button>
+                <p class="success" id="form-success" role="status" hidden>Спасибо! Сообщение отправлено.</p>
+            </form>
+        </div>
+
+    </div>
+
+    <!-- Задание 8: модальное окно (скрыто атрибутом hidden) -->
+    <div class="modal-backdrop" id="contact-modal" hidden>
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button type="button" class="modal-close" aria-label="Закрыть">&times;</button>
+            <h2 id="modal-title">Контакты</h2>
+            <p>Телеграм: <a href="https://t.me/wauimtts">@wauimtts</a></p>
+            <p>Или напишите через форму на этой странице.</p>
+        </div>
+    </div>
+
+    <!-- Задание 9: кнопка «Наверх» -->
+    <button type="button" class="to-top" id="to-top" aria-label="Наверх">&uarr;</button>
+</body>
+</html>
